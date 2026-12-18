@@ -19,8 +19,8 @@ namespace ChessTwo
         public MainWindow()
         {
             InitializeComponent();
-            
-            
+
+            MessageBox.Show("Test!!!");
         }
     }
 }
