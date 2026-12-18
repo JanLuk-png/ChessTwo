@@ -22,7 +22,7 @@ namespace ChessTwo
             Pieces[,] Positions = new Pieces[8, 8];
             Positions[0, 0] = new Pieces("Rook","White",0);
             
-
+            //hallo
 
             
         }
